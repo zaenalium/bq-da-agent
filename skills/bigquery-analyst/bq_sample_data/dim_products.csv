@@ -1,0 +1,21 @@
+product_id,name,category,subcategory,price,cost
+PROD-001,Laptop Pro,Electronics,ELE-01,1233.46,543.0
+PROD-002,Wireless Earbuds,Electronics,ELE-02,143.25,42.51
+PROD-003,Smart Watch,Electronics,ELE-03,314.19,124.24
+PROD-004,Tablet Air,Electronics,ELE-04,539.22,229.35
+PROD-005,Bluetooth Speaker,Electronics,ELE-05,78.75,22.65
+PROD-006,CRM License,Software,SOF-06,1887.46,200.21
+PROD-007,Analytics Suite,Software,SOF-07,1357.96,140.97
+PROD-008,Security Bundle,Software,SOF-08,823.98,80.72
+PROD-009,Cloud Storage,Software,SOF-09,94.41,10.18
+PROD-010,Dev Tools Pro,Software,SOF-10,424.75,36.05
+PROD-011,Consulting Hour,Services,SER-11,265.29,155.94
+PROD-012,Training Session,Services,SER-12,484.03,279.33
+PROD-013,Support Plan,Services,SER-13,327.43,96.73
+PROD-014,Implementation,Services,SER-14,4592.75,2758.03
+PROD-015,Audit Package,Services,SER-15,1283.4,714.52
+PROD-016,Server Rack,Hardware,HAR-16,8491.41,5229.73
+PROD-017,Network Switch,Hardware,HAR-17,604.35,328.39
+PROD-018,Storage Array,Hardware,HAR-18,2927.12,1818.73
+PROD-019,Workstation,Hardware,HAR-19,2664.7,1228.44
+PROD-020,UPS System,Hardware,HAR-20,428.94,203.09
